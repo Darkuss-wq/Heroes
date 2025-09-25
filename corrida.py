@@ -2,15 +2,15 @@ def cadastro():
     #ver =  verificação
     ver = int(input("""---Seja Bem vindo a escola Professor Onelio Porto, escolha como gostaria de seguir adiante---\n1-Professor \n2-Gestor \n3-Aluno \n: """))
 
-#Essa é a parte de acesso ou cadastro do professor:
+    #Essa é a parte de acesso ou cadastro do professor:
     if ver == 1:
-            login = input("É o seu primeiro acesso? 1-Para sim e 2-Para não\n:")
-            if login == 1:
-                #cadastrar = input("Digite seu nome completo: ")
-                #idd = float(input("Digite sua idade em formato em dia, mês e ano de nascimento: "))
+        login = input("É o seu primeiro acesso? 1-Para sim e 2-Para não\n:")
+        if login == 1:
+        #cadastrar = input("Digite seu nome completo: ")
+        #idd = float(input("Digite sua idade em formato em dia, mês e ano de nascimento: "))
                 formacao = input("Escreva em qual faculdade você se formou: ")
                 #enviar = print("\nEnviaremos seus dados para fazer um pré-cadastro. Entraremos em contato caso haja interesse no seu curriculo." )
-            elif login == 2:
+        elif login == 2:
                 nome = input("Digite o seu nome: ")
                 cpf = input("Digite o seu cpf: ")
     #Dentro da parte de professor tem a formação.  
@@ -19,13 +19,13 @@ def cadastro():
                 if formacao == 1:
                     sl = 1596 + (2000)
                 print("O seu salario será de {}".format(sl))
-            elif formacao == 2:
+        elif formacao == 2:
                 sl = 1596 + (3000)                
                 print("O seu salario será de {}".format(sl))    
-            elif formacao == 3:
+        elif formacao == 3:
                 sl = 1596 + (4000)
                 print("O seu salario será de {}".format(sl))
-            print("{} o seu cadastro foi concluido perfeitamente o seu cpf é {}!".format(nome, cpf))
+        print("{} o seu cadastro foi concluido perfeitamente o seu cpf é {}!".format(nome, cpf))
     elif ver == 2:
             nome = input("Digite o seu nome: ")
             cpf = input("Digite o seu cpf")
