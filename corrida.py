@@ -2,14 +2,14 @@ def cadastro():
     #ver =  verificação
     ver = int(input("""---Seja Bem vindo a escola Professor Onelio Porto, escolha como gostaria de seguir adiante---\n1-Professor \n2-Gestor \n3-Aluno \n: """))
 
-   #Essa é a parte de acesso ou cadastro do professor:
+#Essa é a parte de acesso ou cadastro do professor:
     if ver == 1:
             login = input("É o seu primeiro acesso? 1-Para sim e 2-Para não\n:")
             if login == 1:
-                cadastrar = input("Digite seu nome completo: ")
-                idd = float(input("Digite sua idade em formato em dia, mês e ano de nascimento: "))
-                Faculdade = input("Escreva em qual faculdade você se formou: ")
-                enviar = print("\nEnviaremos seus dados para fazer um pré-cadastro. Entraremos em contato caso haja interesse no seu curriculo." )
+                #cadastrar = input("Digite seu nome completo: ")
+                #idd = float(input("Digite sua idade em formato em dia, mês e ano de nascimento: "))
+                formacao = input("Escreva em qual faculdade você se formou: ")
+                #enviar = print("\nEnviaremos seus dados para fazer um pré-cadastro. Entraremos em contato caso haja interesse no seu curriculo." )
             elif login == 2:
                 nome = input("Digite o seu nome: ")
                 cpf = input("Digite o seu cpf: ")
